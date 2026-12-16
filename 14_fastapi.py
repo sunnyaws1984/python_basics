@@ -37,7 +37,7 @@ def get_heroes():
     return heroes
 
 
-# API 3: Search superhero by ID
+# API 3: Search superhero by ID , Remember: In a Python dictionary, we use a key to access its corresponding value.
 @app.get("/heroes/{hero_id}")
 def find_hero(hero_id: int):
 

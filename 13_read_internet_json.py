@@ -6,6 +6,8 @@ import json
 # Internet API URL
 url = "https://jsonplaceholder.typicode.com/users"
 
+#url = "http://test.org/json"  # Fake URL for testing error handling
+
 # Send request to internet
 response = requests.get(url)
 
